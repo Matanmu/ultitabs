@@ -1,5 +1,11 @@
 # @ultitabs/core
 
+## 1.6.2
+
+### Patch Changes
+
+- b152d36: Point package homepage to the docs site at matan.pro/ultitabs and refresh README links.
+
 ## 1.6.1
 
 ### Patch Changes
